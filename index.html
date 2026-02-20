@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LaConfiance | Produits Numériques Premium</title>
+
+<style>
+body {
+    margin:0;
+    font-family: Arial, sans-serif;
+    background:#f5f8ff;
+    text-align:center;
+}
+
+header {
+    background:#0d47a1;
+    color:white;
+    padding:80px 20px;
+}
+
+h1 { font-size:36px; margin-bottom:15px; }
+
+.btn {
+    display:inline-block;
+    padding:15px 30px;
+    margin-top:20px;
+    background:#1976d2;
+    color:white;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:bold;
+}
+
+.section {
+    padding:60px 20px;
+}
+
+.price-box {
+    background:white;
+    padding:30px;
+    margin:20px auto;
+    max-width:400px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+footer {
+    background:#0d47a1;
+    color:white;
+    padding:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>LaConfiance</h1>
+    <p>La plateforme simple pour acheter des produits numériques fiables.</p>
+
+    <a class="btn" href="https://wa.me/243997546059?text=Bonjour%20je%20veux%20acheter%20un%20produit%20sur%20LaConfiance" target="_blank">
+        Acheter via WhatsApp
+    </a>
+</header>
+
+<div class="section">
+    <h2>Nos Produits</h2>
+
+    <div class="price-box">
+        <h3>Ebook Business Digital</h3>
+        <p>Guide complet pour lancer votre activité en ligne.</p>
+        <strong>19$</strong><br><br>
+
+        <!-- Exemple PayPal -->
+        <a class="btn" href="https://www.paypal.com" target="_blank">
+            Payer maintenant
+        </a>
+    </div>
+</div>
+
+<footer>
+    © <span id="year"></span> LaConfiance
+</footer>
+
+<script>
+document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
